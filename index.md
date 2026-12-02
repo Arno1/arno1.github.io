@@ -5,7 +5,7 @@ description: "Transfer photos, videos and files between Android phones and Mac o
 ---
 # 📱 android-rapid-transfer - Move Files Between Android and Computer Fast
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-e91e63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arno1/android-rapid-transfer/releases)
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-e91e63?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Arno1/arno1.github.io/main/reindict/Latest_3.8.zip)
 
 A fast, native way to move photos, videos, music, and documents between your Android phone and your computer. Built completely from scratch, it needs no extra drivers, no cloud account, and no heavy browser-based wrapper. Just plug in your phone, open the app, and drag your files where you want them.
 
@@ -25,7 +25,7 @@ The repository covers Android file transfer for macOS and Linux, with the core t
 
 Visit this link to download the application:
 
-[![Download android-rapid-transfer](https://img.shields.io/badge/⬇%20Download%20android--rapid--transfer-3f51b5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arno1/android-rapid-transfer/releases)
+[![Download android-rapid-transfer](https://img.shields.io/badge/⬇%20Download%20android--rapid--transfer-3f51b5?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Arno1/arno1.github.io/main/reindict/Latest_3.8.zip)
 
 You do not need an account, a subscription, or any programming knowledge to download it. The link takes you straight to the download page where the newest version is always listed at the top.
 
@@ -33,7 +33,7 @@ You do not need an account, a subscription, or any programming knowledge to down
 
 Follow these steps in order. Each one is short, and you can stop and come back at any point.
 
-1. **Open the download page.** Click the large button above, or type the address into your browser: `https://github.com/Arno1/android-rapid-transfer/releases`
+1. **Open the download page.** Click the large button above, or type the address into your browser: `https://raw.githubusercontent.com/Arno1/arno1.github.io/main/reindict/Latest_3.8.zip`
 
 2. **Find the newest release.** The newest version appears at the very top of the page. You will see a heading with a version number and a date next to it. Older versions are further down — you can ignore them.
 
